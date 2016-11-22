@@ -8,8 +8,6 @@
 
 [FastFieldRules](FastFieldRules)
 
-[License](License)
-
-[Custom Messages](CustomMessages)
-
 [FAQ](FAQ)
+
+[License](License)
