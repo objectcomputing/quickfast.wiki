@@ -2,22 +2,14 @@
 
 [Getting Started](GettingStarted)
 
-ReleaseNotes
+[Linux Installation Script](LinuxInstallationScript)
 
-LinuxInstallationScript
+[Error Messages](ErrorMessages)
 
-ErrorMessages
+[FastFieldRules](FastFieldRules)
 
-EnglishOnlyDiscussion
+[License](License)
 
-Exchanges.wiki
+[Custom Messages](CustomMessages)
 
-News.wiki
-
-FAQ
-
-FastFieldRules
-
-License
-
-CustomMessages
+[FAQ](FAQ)
