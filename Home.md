@@ -1,6 +1,6 @@
 #QuickFAST Wiki
 
-GettingStarted
+[Getting Started](GettingStarted)
 
 ReleaseNotes
 
