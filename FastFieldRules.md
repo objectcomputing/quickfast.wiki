@@ -1,4 +1,6 @@
-FAST Field Interpretation Rules
+#FAST Field Interpretation Rules
+
+You don't need to know these rules to *use* QuickFAST because QuickFAST knows them for you, but if you are interested, or if you are trying to diagnose an encoding/decoding problem, here's my cheat sheet.
 
 <pre>
 |Field Op  |Presence  |PMAP |Value in Stream|Null? |App Value         |Dictionary        | 
