@@ -1,6 +1,7 @@
 #FAST Field Interpretation Rules
 
 You don't need to know these rules to *use* QuickFAST because QuickFAST knows them for you, but if you are interested, or if you are trying to diagnose an encoding/decoding problem, here's my cheat sheet.
+Start in the first column (Field Op).  Read down until you find what you're looking for then move to the next column to the right.  Repeat until you get to the App Value and Dictionary columns which tell you what goes in the Application record and the Dictionary respectively.
 
 <pre>
 |Field Op  |Presence  |PMAP |Value in Stream|Null? |App Value         |Dictionary        | 
